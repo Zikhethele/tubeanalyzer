@@ -15,3 +15,11 @@ Sitemap: unknown (could not fetch)
 Search Console: not connected
 PR: none new — docs-only log PR #1 is still open; this entry was added to its branch
 Needs owner: merge PR #1 and allow yessherlock.com and www.yessherlock.com in the routine environment's network policy. Until then the daily check cannot see production.
+
+## 2026-11-23
+Red: none confirmed. 10 live checks failed with "CONNECT tunnel failed, response 403": the sandbox egress proxy still blocks yessherlock.com (third run in a row). Not a site fault; the `/reports/` and soft-404 "fails" are the same blocked requests.
+Changed: n/a (no live data; no baseline)
+Sitemap: unknown (could not fetch)
+Search Console: not connected
+PR: none new — docs-only log PR #1 is still open; this entry was added to its branch
+Needs owner: merge PR #1 and allow yessherlock.com and www.yessherlock.com in the routine environment's network policy. Until then the daily check cannot see production.
